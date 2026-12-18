@@ -1,6 +1,6 @@
 ## Olá! Eu sou Atus Batista de Oliveira 👋
 
-**Desenvolvedor Full Stack** · Node.js (NestJS) · Java (Spring Boot) · Next.js · PostgreSQL
+**Desenvolvedor Full Stack** · Node.js (NestJS) · Java (Spring Boot) · Next.js · PostgreSQL<br>
 📍 Irecê, Bahia · Concluindo Análise e Desenvolvimento de Sistemas no IFBA
 
 Trabalho há quase 2 anos com tecnologia aplicada à gestão pública, no projeto **Cidades Inteligentes – Municípios**. Lá colaboro com a equipe de desenvolvimento em plataformas usadas por prefeituras: arquivo público digital com busca semântica e gestão de demandas urbanas com mapas.
